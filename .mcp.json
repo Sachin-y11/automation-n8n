@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "next-devtools": {
+      "command": "npx",
+      "args": ["-y", "next-devtools-mcp@latest"]
+    },
+    "my-mcp-server-ca96fee1": {
+      "url": "http://localhost:3000/",
+      "type": "http"
+    }
+  }
+}
